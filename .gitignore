@@ -1,0 +1,41 @@
+# Visual Studio user and workspace files
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+bin/
+build/
+dist/
+out/
+
+# MSVC intermediate files
+*.obj
+*.iobj
+*.ipdb
+*.idb
+*.ilk
+*.pch
+*.pdb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.tmp
+
+# Local caches and lists
+*.FileListAbsolute.txt
+*.write.1u.tlog
+*.read.1.tlog
+*.write.1.tlog
+*.command.1.tlog
+*.secondary.1.tlog
+
+# Generated binaries
+zzzbin/
